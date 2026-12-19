@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large / generated assets
+*.wav
+*.onnx
+*.onnx.json
+
+# Firmware build output (IAR / CCS)
+board_code/Debug/
+board_code/Release/
+board_code/settings/
+*.out
+*.axf
+
+# OS / editor
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
